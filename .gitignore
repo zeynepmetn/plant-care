@@ -1,0 +1,19 @@
+# Gizli bilgiler
+.env
+firmware/plantcare/secrets.h
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sunucu çıktıları
+*.jpg
+sensor_verileri.txt
+
+# Arduino / IDE
+build/
+.vscode/
+.idea/
+.DS_Store
